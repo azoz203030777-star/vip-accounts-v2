@@ -1,5 +1,7 @@
 package net.vip.accounts.ui
 
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import android.content.Context
 import android.widget.Toast
 import androidx.compose.foundation.clickable
@@ -122,6 +124,6 @@ fun GhostButton(text: String, modifier: Modifier = Modifier, onClick: () -> Unit
 @Composable
 fun SubTopBar(title: String, onBack: () -> Unit) = TopAppBar(
     title = { Text(title) },
-    navigationIcon = { IconButton(onBack) { Icon(androidx.compose.material.icons.Icons.AutoMirrored.Filled.ArrowBack, "رجوع") } },
+    navigationIcon = { IconButton(onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "رجوع") } },
     colors = TopAppBarDefaults.topAppBarColors(containerColor = androidx.compose.ui.graphics.Color.White),
 )
