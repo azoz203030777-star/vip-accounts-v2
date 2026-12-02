@@ -1,6 +1,7 @@
 package net.vip.accounts.data
 
 import androidx.room.withTransaction
+import net.vip.accounts.domain.BackdatedException
 import net.vip.accounts.domain.Corrections
 import net.vip.accounts.domain.LedgerException
 import net.vip.accounts.domain.LedgerRules
